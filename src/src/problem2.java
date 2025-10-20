@@ -16,5 +16,15 @@ public class problem2 {
         return max;
     }
 
+    public int findMin() {
+        int min = numbers[0];
+        for (int num : numbers) {
+            if (num < min) {
+                min = num;
+            }
+        }
+        return min;
+    }
+
 
 }
