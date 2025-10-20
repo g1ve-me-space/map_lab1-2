@@ -26,5 +26,19 @@ public class problem2 {
         return min;
     }
 
+    public int findMaxSum() {
+        int total = 0;
+        for (int num : numbers) {
+            total += num;
+        }
+        return total - findMin();
+    }
 
+    public int findMinSum() {
+        int total = 0;
+        for (int num : numbers) {
+            total += num;
+        }
+        return total - findMax();
+    }
 }
